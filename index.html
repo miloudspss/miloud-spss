@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miloud SPSS - منشور إعلاني</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  background:#060d1e;
+  display:flex; justify-content:center; align-items:flex-start;
+  min-height:100vh; font-family:'Cairo',sans-serif; padding:30px 16px;
+}
+.post-card {
+  width:620px;
+  background:linear-gradient(160deg,#0d1b3e 0%,#120d2e 55%,#091525 100%);
+  border-radius:26px; overflow:hidden; position:relative;
+  box-shadow:0 40px 100px rgba(0,0,0,0.7), 0 0 0 1px rgba(99,179,237,0.1);
+  animation:fadeUp 0.7s cubic-bezier(.22,1,.36,1) forwards;
+}
+@keyframes fadeUp { from{opacity:0;transform:translateY(40px)} to{opacity:1;transform:translateY(0)} }
+.bg-orb { position:absolute; border-radius:50%; filter:blur(70px); opacity:.1; pointer-events:none; }
+.orb1 { width:320px; height:320px; background:#4fc3f7; top:-120px; right:-120px; }
+.orb2 { width:280px; height:280px; background:#ce93d8; bottom:-100px; left:-100px; }
+
+/* HEADER */
+.header {
+  background:linear-gradient(135deg,#1565C0 0%,#0D47A1 50%,#311B92 100%);
+  padding:24px 28px 20px; position:relative; overflow:hidden;
+}
+.header::before {
+  content:''; position:absolute; inset:0;
+  background:url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M20 20.5V18H0v5h5v5H0v5h20v-9.5zm-2 9.5H2v-5h5v-5H2v-3h16v13.5z'/%3E%3C/g%3E%3C/svg%3E");
+}
+.header-top { display:flex; align-items:center; justify-content:space-between; margin-bottom:14px; }
+.brand-group { display:flex; align-items:center; gap:12px; }
+.brand-icon { width:50px; height:50px; background:rgba(255,255,255,0.14); border-radius:14px; display:flex; align-items:center; justify-content:center; font-size:24px; border:1px solid rgba(255,255,255,0.2); }
+.brand-name { color:#fff; font-size:20px; font-weight:900; }
+.brand-sub  { color:rgba(255,255,255,0.55); font-size:11px; }
+.target-badges { display:flex; gap:6px; }
+.target-badge { background:rgba(255,213,79,0.18); border:1px solid rgba(255,213,79,0.45); border-radius:50px; padding:4px 11px; color:#FFD54F; font-size:11px; font-weight:700; }
+.header-title { color:#fff; font-size:23px; font-weight:900; line-height:1.5; position:relative; }
+.header-title span { color:#FFD54F; }
+
+/* BODY */
+.body { padding:22px 28px; position:relative; z-index:1; }
+.quote-box {
+  background:rgba(255,213,79,0.07); border:1px solid rgba(255,213,79,0.22);
+  border-radius:12px; padding:12px 18px; margin-bottom:20px;
+  color:#FFD54F; font-size:14px; font-weight:700;
+  text-align:center; font-family:'Amiri',serif; line-height:1.8;
+}
+.hook-text { color:#CFD8DC; font-size:14px; line-height:1.9; margin-bottom:20px; border-right:3px solid #4FC3F7; padding-right:14px; }
+.section-title { color:#80DEEA; font-size:12px; font-weight:700; letter-spacing:2px; margin-bottom:13px; display:flex; align-items:center; gap:8px; }
+.section-title::after { content:''; flex:1; height:1px; background:linear-gradient(to left,transparent,#80DEEA30); }
+
+/* SERVICES */
+.services-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:22px; }
+.service-item {
+  background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08);
+  border-radius:14px; padding:14px 16px; display:flex; align-items:center; gap:10px;
+  cursor:pointer; transition:all 0.25s cubic-bezier(.22,1,.36,1);
+  position:relative; overflow:hidden; opacity:0; animation:popIn 0.4s ease forwards;
+}
+.service-item:nth-child(1){animation-delay:.05s} .service-item:nth-child(2){animation-delay:.1s}
+.service-item:nth-child(3){animation-delay:.15s} .service-item:nth-child(4){animation-delay:.2s}
+.service-item:nth-child(5){animation-delay:.25s} .service-item:nth-child(6){animation-delay:.3s}
+.service-item:nth-child(7){animation-delay:.35s}
+@keyframes popIn { from{opacity:0;transform:scale(0.93)} to{opacity:1;transform:scale(1)} }
+.service-item::after { content:''; position:absolute; inset:0; background:linear-gradient(135deg,rgba(79,195,247,0.1),transparent); opacity:0; transition:opacity 0.25s; }
+.service-item:hover { border-color:rgba(79,195,247,0.45); transform:translateY(-3px) scale(1.02); box-shadow:0 8px 24px rgba(79,195,247,0.15); }
+.service-item:hover::after { opacity:1; }
+.service-item:active { transform:scale(0.98); }
+.service-emoji { font-size:22px; flex-shrink:0; }
+.service-info  { flex:1; }
+.service-text  { color:#E0E0E0; font-size:13px; font-weight:700; line-height:1.4; }
+.service-hint  { color:rgba(255,255,255,0.35); font-size:10px; margin-top:2px; }
+.arrow-icon    { color:rgba(79,195,247,0.45); font-size:12px; transition:transform 0.2s,color 0.2s; }
+.service-item:hover .arrow-icon { transform:translateX(-4px); color:#4FC3F7; }
+
+/* PRECISION BANNER */
+.precision-section {
+  background:linear-gradient(135deg,rgba(0,200,150,0.07),rgba(0,150,200,0.07));
+  border:1px solid rgba(0,200,150,0.2); border-radius:16px;
+  padding:18px 20px; margin-bottom:20px; cursor:pointer; transition:all 0.3s;
+  position:relative; overflow:hidden;
+}
+.precision-section::before { content:''; position:absolute; top:0; right:0; width:4px; height:100%; background:linear-gradient(to bottom,#00BFA5,#0288D1); }
+.precision-section:hover { border-color:rgba(0,200,150,0.4); transform:translateY(-2px); box-shadow:0 8px 24px rgba(0,200,150,0.12); }
+.precision-header { display:flex; align-items:center; gap:12px; }
+.precision-icon-wrap { width:46px; height:46px; background:linear-gradient(135deg,#00BFA5,#0288D1); border-radius:12px; display:flex; align-items:center; justify-content:center; font-size:22px; flex-shrink:0; }
+.precision-title-group { flex:1; }
+.precision-title { color:#E0F2F1; font-size:15px; font-weight:900; }
+.precision-sub   { color:rgba(255,255,255,0.45); font-size:11px; margin-top:2px; }
+.precision-arrow { color:rgba(0,200,150,0.6); font-size:18px; transition:transform 0.3s; }
+.precision-section:hover .precision-arrow { transform:translateX(-5px); color:#00BFA5; }
+.precision-tag { display:inline-flex; align-items:center; gap:5px; background:rgba(0,200,150,0.12); border:1px solid rgba(0,200,150,0.25); border-radius:50px; padding:3px 10px; color:#80CBC4; font-size:11px; font-weight:600; margin-top:10px; }
+
+/* TOOLS */
+.tools-row { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:20px; }
+.tool-badge { background:linear-gradient(135deg,#1565C0,#311B92); border:1px solid rgba(255,255,255,0.15); border-radius:8px; padding:5px 13px; color:#fff; font-size:12px; font-weight:700; }
+.divider { height:1px; background:linear-gradient(to right,transparent,rgba(255,255,255,0.08),transparent); margin:16px 0; }
+
+/* CTA */
+.cta-box { background:linear-gradient(135deg,rgba(21,101,192,0.22),rgba(49,27,146,0.22)); border:1px solid rgba(79,195,247,0.18); border-radius:16px; padding:18px 20px; margin-bottom:16px; }
+.cta-title { color:#FFD54F; font-size:16px; font-weight:900; margin-bottom:13px; text-align:center; }
+.contact-items { display:flex; flex-direction:column; gap:9px; }
+.contact-item { display:flex; align-items:center; gap:10px; color:#E0E0E0; font-size:13px; }
+.contact-icon { width:30px; height:30px; border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:14px; flex-shrink:0; font-weight:900; color:#fff; }
+.fb-icon{background:#1877F2} .wa-icon{background:#25D366} .mail-icon{background:#EA4335}
+
+/* FOOTER */
+.footer { background:rgba(0,0,0,0.25); padding:12px 28px; display:flex; justify-content:space-between; align-items:center; border-top:1px solid rgba(255,255,255,0.06); }
+.footer-text { color:rgba(255,255,255,0.38); font-size:11px; }
+.footer-hashtags { color:#4FC3F7; font-size:11px; font-weight:600; }
+
+/* MODAL */
+.modal-overlay {
+  position:fixed; inset:0; z-index:9999;
+  background:rgba(0,0,0,0.82); backdrop-filter:blur(6px);
+  display:flex; align-items:center; justify-content:center;
+  opacity:0; pointer-events:none; transition:opacity 0.3s; padding:16px;
+}
+.modal-overlay.open { opacity:1; pointer-events:all; }
+.modal {
+  background:linear-gradient(160deg,#0f1f48 0%,#160f38 100%);
+  border:1px solid rgba(255,255,255,0.1); border-radius:22px;
+  width:100%; max-width:560px; max-height:88vh; overflow-y:auto;
+  transform:scale(0.88) translateY(20px);
+  transition:transform 0.35s cubic-bezier(.22,1,.36,1);
+  box-shadow:0 30px 80px rgba(0,0,0,0.6);
+  scrollbar-width:thin; scrollbar-color:#1565C0 transparent;
+}
+.modal-overlay.open .modal { transform:scale(1) translateY(0); }
+.modal-header {
+  display:flex; align-items:center; gap:14px; padding:22px 24px 16px;
+  border-bottom:1px solid rgba(255,255,255,0.08);
+  position:sticky; top:0; background:linear-gradient(160deg,#0f1f48,#160f38); z-index:2;
+}
+.modal-emoji-bg { width:56px; height:56px; border-radius:16px; flex-shrink:0; display:flex; align-items:center; justify-content:center; font-size:28px; }
+.modal-title    { color:#fff; font-size:17px; font-weight:900; line-height:1.35; }
+.modal-subtitle { color:#80DEEA; font-size:12px; margin-top:3px; }
+.modal-close {
+  margin-right:auto; background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.12);
+  border-radius:50%; width:32px; height:32px; color:#aaa; font-size:14px;
+  cursor:pointer; transition:all 0.2s; display:flex; align-items:center; justify-content:center; flex-shrink:0;
+}
+.modal-close:hover { background:rgba(255,50,50,0.2); color:#ff6b6b; }
+.modal-body { padding:20px 24px; }
+.modal-description { color:#B0BEC5; font-size:13.5px; line-height:1.9; margin-bottom:18px; border-right:3px solid #4FC3F7; padding-right:13px; }
+.modal-section-title { color:#80DEEA; font-size:12px; font-weight:700; letter-spacing:1.5px; margin-bottom:12px; display:flex; align-items:center; gap:7px; }
+.modal-section-title::after { content:''; flex:1; height:1px; background:linear-gradient(to left,transparent,#80DEEA30); }
+.modal-points { display:flex; flex-direction:column; gap:9px; margin-bottom:18px; }
+.modal-point { display:flex; align-items:flex-start; gap:10px; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.07); border-radius:10px; padding:10px 13px; transition:background 0.2s; }
+.modal-point:hover { background:rgba(79,195,247,0.07); border-color:rgba(79,195,247,0.2); }
+.point-icon { font-size:15px; flex-shrink:0; margin-top:1px; }
+.point-text { color:#CFD8DC; font-size:13px; line-height:1.6; }
+.modal-highlight { background:rgba(255,213,79,0.09); border:1px solid rgba(255,213,79,0.25); border-radius:10px; padding:12px 16px; color:#FFD54F; font-size:13px; font-weight:700; line-height:1.7; text-align:center; }
+.modal-footer { padding:14px 24px 20px; display:flex; justify-content:center; }
+.modal-cta-btn { background:linear-gradient(135deg,#1565C0,#311B92); border:none; border-radius:50px; padding:10px 28px; color:#fff; font-family:'Cairo',sans-serif; font-size:13px; font-weight:700; cursor:pointer; transition:all 0.2s; box-shadow:0 4px 14px rgba(21,101,192,0.4); }
+.modal-cta-btn:hover { transform:translateY(-2px); box-shadow:0 6px 20px rgba(21,101,192,0.5); }
+
+/* PRECISION MODAL EXTRAS */
+.precision-modal-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:18px; }
+.precision-card { background:rgba(0,200,150,0.06); border:1px solid rgba(0,200,150,0.15); border-radius:12px; padding:13px; transition:all 0.2s; }
+.precision-card:hover { background:rgba(0,200,150,0.1); border-color:rgba(0,200,150,0.3); transform:translateY(-2px); }
+.precision-card-icon  { font-size:20px; margin-bottom:7px; }
+.precision-card-title { color:#E0F2F1; font-size:13px; font-weight:700; margin-bottom:5px; }
+.precision-card-text  { color:#90A4AE; font-size:11.5px; line-height:1.6; }
+.steps-timeline { display:flex; flex-direction:column; gap:8px; margin-bottom:18px; }
+.step-row { display:flex; align-items:center; gap:12px; }
+.step-num { width:28px; height:28px; background:linear-gradient(135deg,#1565C0,#311B92); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:900; color:#fff; flex-shrink:0; }
+.step-line { flex:1; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); border-radius:8px; padding:8px 12px; }
+.step-title { color:#E0E0E0; font-size:13px; font-weight:700; }
+.step-desc  { color:#78909C; font-size:11px; margin-top:2px; }
+.guarantee-box { background:linear-gradient(135deg,rgba(255,215,0,0.08),rgba(255,152,0,0.08)); border:1px solid rgba(255,215,0,0.2); border-radius:12px; padding:13px 16px; margin-bottom:16px; }
+.guarantee-title { color:#FFD54F; font-size:13px; font-weight:900; margin-bottom:8px; }
+.guarantee-items { display:flex; flex-direction:column; gap:6px; }
+.guarantee-item { color:#CFD8DC; font-size:12.5px; display:flex; gap:8px; align-items:flex-start; }
+</style>
+</head>
+<body>
+
+<div class="post-card">
+  <div class="bg-orb orb1"></div>
+  <div class="bg-orb orb2"></div>
+
+  <div class="header">
+    <div class="header-top">
+      <div class="brand-group">
+        <div class="brand-icon">📊</div>
+        <div>
+          <div class="brand-name">Miloud SPSS</div>
+          <div class="brand-sub">مدرب ومحلل بيانات محترف</div>
+        </div>
+      </div>
+      <div class="target-badges">
+        <span class="target-badge">L · M · D</span>
+        <span class="target-badge">🇩🇿</span>
+      </div>
+    </div>
+    <div class="header-title">
+      هل مذكرتك تشغل بالك؟<br>
+      <span>نحن هنا من الفكرة حتى المناقشة! ✅</span>
+    </div>
+  </div>
+
+  <div class="body">
+    <div class="quote-box">❝ جودة البحث تعتمد كلياً على جودة المدخلات ❞</div>
+
+    <p class="hook-text">
+      لست وحدك في هذه الرحلة. نقدم لك دعماً أكاديمياً متكاملاً وموثوقاً،
+      يُعدّك لمواجهة لجنة المناقشة بثقة واحتراف — <strong style="color:#4FC3F7">اضغط على أي خدمة لتعرف التفاصيل 👇</strong>
+    </p>
+
+    <div class="section-title">✦ خدماتنا · اضغط للتفاصيل</div>
+
+    <div class="services-grid">
+      <div class="service-item" onclick="openModal('plan')">
+        <span class="service-emoji">📋</span>
+        <div class="service-info">
+          <div class="service-text">إعداد خطة البحث المتكاملة</div>
+          <div class="service-hint">👆 اضغط للتفاصيل</div>
+        </div>
+        <span class="arrow-icon">◀</span>
+      </div>
+      <div class="service-item" onclick="openModal('lit')">
+        <span class="service-emoji">📚</span>
+        <div class="service-info">
+          <div class="service-text">الدراسات السابقة والتعقيب النقدي</div>
+          <div class="service-hint">👆 اضغط للتفاصيل</div>
+        </div>
+        <span class="arrow-icon">◀</span>
+      </div>
+      <div class="service-item" onclick="openModal('stats')">
+        <span class="service-emoji">📊</span>
+        <div class="service-info">
+          <div class="service-text">التحليل الإحصائي الاحترافي</div>
+          <div class="service-hint">👆 اضغط للتفاصيل</div>
+        </div>
+        <span class="arrow-icon">◀</span>
+      </div>
+      <div class="service-item" onclick="openModal('survey')">
+        <span class="service-emoji">📝</span>
+        <div class="service-info">
+          <div class="service-text">تصميم الاستبيان الإلكتروني</div>
+          <div class="service-hint">👆 اضغط للتفاصيل</div>
+        </div>
+        <span class="arrow-icon">◀</span>
+      </div>
+      <div class="service-item" onclick="openModal('turnitin')">
+        <span class="service-emoji">🔍</span>
+        <div class="service-info">
+          <div class="service-text">قياس نسبة الاقتباس Turnitin</div>
+          <div class="service-hint">👆 اضغط للتفاصيل</div>
+        </div>
+        <span class="arrow-icon">◀</span>
+      </div>
+      <div class="service-item" onclick="openModal('defense')">
+        <span class="service-emoji">🛡️</span>
+        <div class="service-info">
+          <div class="service-text">حقيبة يوم المناقشة 🆕</div>
+          <div class="service-hint">👆 اضغط للتفاصيل</div>
+        </div>
+        <span class="arrow-icon">◀</span>
+      </div>
+      <div class="service-item" onclick="openModal('format')">
+        <span class="service-emoji">🎨</span>
+        <div class="service-info">
+          <div class="service-text">التنسيق النهائي والإخراج</div>
+          <div class="service-hint">👆 اضغط للتفاصيل</div>
+        </div>
+        <span class="arrow-icon">◀</span>
+      </div>
+    </div>
+
+    <!-- PRECISION BANNER -->
+    <div class="precision-section" onclick="openModal('precision')">
+      <div class="precision-header">
+        <div class="precision-icon-wrap">🎯</div>
+        <div class="precision-title-group">
+          <div class="precision-title">لماذا نحن؟ — دقة العمل والاحترافية</div>
+          <div class="precision-sub">اضغط لتعرف ما يميّزنا عن غيرنا</div>
+        </div>
+        <div class="precision-arrow">◀</div>
+      </div>
+      <div class="precision-tag">✦ ضمان الجودة · تسليم في الوقت · خبرة جامعية موثوقة</div>
+    </div>
+
+    <div class="section-title">✦ البرامج المستخدمة</div>
+    <div class="tools-row">
+      <span class="tool-badge">SPSS</span>
+      <span class="tool-badge">SmartPLS</span>
+      <span class="tool-badge">AMOS</span>
+      <span class="tool-badge">JASP</span>
+      <span class="tool-badge">R</span>
+      <span class="tool-badge">NVivo</span>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="cta-box">
+      <div class="cta-title">📩 تواصل معنا الآن</div>
+      <div class="contact-items">
+        <div class="contact-item">
+          <div class="contact-icon fb-icon">f</div>
+          <span>Facebook: <strong>Miloud spss</strong></span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon wa-icon">💬</div>
+          <span>WhatsApp: <strong>(213) 06.58.38.52.80</strong></span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon mail-icon">✉</div>
+          <span>toumiatm@gmail.com</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-text">ميلود | مدرب ومحلل بيانات محترف 🇩🇿</div>
+    <div class="footer-hashtags">#مذكرة_ماستر &nbsp;#بحث_علمي &nbsp;#SPSS</div>
+  </div>
+</div>
+
+<!-- MODAL - outside post-card to avoid overflow:hidden clipping -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeOnOverlay(event)">
+  <div class="modal" id="modal">
+    <div class="modal-header">
+      <div class="modal-emoji-bg" id="modalEmojiBg"><span id="modalEmoji">📋</span></div>
+      <div>
+        <div class="modal-title"    id="modalTitle"></div>
+        <div class="modal-subtitle" id="modalSubtitle"></div>
+      </div>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body"   id="modalBody"></div>
+    <div class="modal-footer">
+      <button class="modal-cta-btn" onclick="closeModal()">← العودة للخدمات</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const S = {
+  plan:{
+    emoji:'📋',color:'#1565C0',
+    title:'إعداد خطة البحث المتكاملة',
+    subtitle:'من الفكرة إلى هيكل بحثي رصين',
+    desc:'نبني لك خطة البحث وفق الهيكل الأكاديمي المعتمد في الجامعات الجزائرية، لضمان قبولها من طرف المشرف ولجنة المناقشة بدون تعديلات متكررة ومرهقة.',
+    pts:[
+      ['✅','صياغة عنوان البحث بدقة يعكس متغيرات دراستك بالكامل'],
+      ['✅','كتابة مقدمة احترافية من العام إلى الخاص (الهرم المقلوب)'],
+      ['✅','صياغة مشكلة البحث وتحديد "الفجوة البحثية" بأسلوب أكاديمي محكم'],
+      ['✅','تحويل أفكارك النظرية (Concepts) إلى متغيرات قابلة للقياس (Variables)'],
+      ['✅','وضع التعريفات الإجرائية (Operational Definitions) بدقة علمية'],
+      ['✅','صياغة الأهداف بشكل واضح وكامل ومحدد وفق معايير SMART'],
+      ['✅','تحديد المنهج الأنسب مع تبرير علمي قوي يُقنع المشرف واللجنة'],
+      ['✅','اقتراح هيكل الفصول المنطقي والمتكامل الذي ينظّم أفكارك'],
+    ],
+    hl:'💡 نكتب لك "جواز مرور" علمي يُقنع المشرف ولجنة المناقشة بجدية عملك ودقته'
+  },
+  lit:{
+    emoji:'📚',color:'#00695C',
+    title:'الدراسات السابقة والتعقيب النقدي',
+    subtitle:'أرضية نظرية صلبة لبحثك',
+    desc:'مراجعة الدراسات السابقة ليست مجرد عرض سردي مُملّ، بل هي عملية ترسيخ للجذور النظرية لبحثك وتحديد موقع دراستك من المعرفة الحالية بشكل أكاديمي راقٍ.',
+    pts:[
+      ['✅','انتقاء الدراسات الحديثة (آخر 5 سنوات) التي تخدم متغيراتك مباشرة'],
+      ['✅','تصنيف ذكي: بحسب المتغير المستقل، التابع، أو كليهما معاً'],
+      ['✅','تلخيص دقيق لكل دراسة: الباحث، العنوان، الهدف، العينة، المنهج، النتائج'],
+      ['✅','تعقيب نقدي أكاديمي: أوجه التشابه والاختلاف مع دراستك الحالية'],
+      ['✅','إبراز الإضافة العلمية لدراستك وما تضيفه للمعرفة الموجودة'],
+      ['✅','توفير ملفات PDF للمراجع المعتمدة كمرجع يُقدَّم للمشرف'],
+    ],
+    hl:'📌 نعتمد على قواعد بيانات Scopus والمكتبات الجامعية الجزائرية والعالمية'
+  },
+  stats:{
+    emoji:'📊',color:'#1565C0',
+    title:'التحليل الإحصائي الاحترافي',
+    subtitle:'SPSS · SmartPLS · AMOS · JASP · R · NVivo',
+    desc:'نُحلّل بياناتك الاستبيانية بدقة إحصائية عالية ونُقدّم لك النتائج مع تفسير مفصّل لكل معامل، مما يُمكّنك من الإجابة على تساؤلات بحثك باحترافية أمام اللجنة.',
+    pts:[
+      ['📌','اختبارات الثبات والصدق: Cronbach Alpha, AVE, Composite Reliability, CFA'],
+      ['📌','الإحصاء الوصفي الكامل للعينة والمتغيرات مع جداول وأشكال بيانية'],
+      ['📌','اختبار الفرضيات: Regression, SEM, T-test, ANOVA, Chi-square وغيرها'],
+      ['📌','نمذجة المعادلات الهيكلية SEM عبر AMOS أو SmartPLS بالكامل'],
+      ['📌','تفسير النتائج ومناقشتها في ضوء الدراسات السابقة'],
+      ['📌','تحليل المقابلات النوعية عبر برنامج NVivo (Thematic Analysis)'],
+    ],
+    hl:'⚡ تسليم النتائج مع جداول وأشكال بيانية جاهزة للإدراج في المذكرة مباشرة'
+  },
+  survey:{
+    emoji:'📝',color:'#6A1B9A',
+    title:'تصميم وبناء الاستبيان الإلكتروني',
+    subtitle:'أداة قياس دقيقة وموثوقة تصمد أمام اللجنة',
+    desc:'تصميم الاستبيان هو أساس البيانات — إذا كانت أداتك ضعيفة ستكون نتائجك ضعيفة. نبني لك استبياناً علمياً محكماً من المقاييس الدولية الموثقة.',
+    pts:[
+      ['✅','تحويل متغيراتك إلى محاور وأبعاد وفقرات قابلة للقياس الإحصائي'],
+      ['✅','انتقاء مقاييس موثقة من الأدبيات العلمية الدولية المحكّمة'],
+      ['✅','صياغة الفقرات بلغة عربية فصيحة وواضحة لا تحمل تأويلين'],
+      ['✅','تصميم النسخة الإلكترونية جاهزة للنشر (Google Forms / Microsoft Forms)'],
+      ['✅','إضافة تعليمات واضحة لضمان جودة الإجابات وتقليل التحيز'],
+      ['✅','إمكانية دراسة استطلاعية أولية (Pilot Study) للتحقق من الثبات'],
+    ],
+    hl:'🎯 استبيان مُعتمَد علمياً يتجاوز تساؤلات لجنة المناقشة بثقة تامة'
+  },
+  turnitin:{
+    emoji:'🔍',color:'#B71C1C',
+    title:'قياس نسبة الاقتباس Turnitin',
+    subtitle:'وتخفيضها إلى الحد المقبول أكاديمياً',
+    desc:'نقيس نسبة التشابه في مذكرتك عبر برنامج Turnitin المعتمد دولياً، ثم نعمل على تخفيضها إلى حد مقبول دون المساس بالمعنى والأسلوب الأكاديمي.',
+    pts:[
+      ['🔴','فحص المذكرة الكاملة وتحديد المقاطع ذات نسبة تشابه عالية'],
+      ['🟡','إعادة الصياغة الأكاديمية (Paraphrasing) للمقاطع المكررة بأسلوب راقٍ'],
+      ['🟢','التأكد من أن النسبة النهائية ضمن معايير جامعتك (أقل من 20%)'],
+      ['✅','إصدار تقرير Turnitin رسمي يُقدَّم للمشرف ولجنة المناقشة'],
+    ],
+    hl:'📄 النسبة المقبولة في معظم الجامعات الجزائرية: أقل من 20%'
+  },
+  defense:{
+    emoji:'🛡️',color:'#1B5E20',
+    title:'حقيبة يوم المناقشة',
+    subtitle:'Defense Preparation Kit 🆕',
+    desc:'خدمة جديدة وحصرية! نُعدّك نفسياً وعلمياً لمواجهة لجنة المناقشة بكل ثقة واحتراف، من أول دقيقة تُقدّم فيها نفسك حتى اللحظة التي ينطق فيها الرئيس بنتيجتك.',
+    pts:[
+      ['🎯','مراجعة شاملة للمذكرة وتحديد نقاط الضعف المحتملة قبل يوم المناقشة'],
+      ['🎤','إعداد عرض PowerPoint احترافي وموجز (10-15 دقيقة) بتصميم مميز'],
+      ['❓','قائمة بأهم الأسئلة المتوقعة من اللجنة مع نماذج إجابة جاهزة'],
+      ['💡','تدريب على أسلوب الإجابة المنهجية والهادئة أمام اللجنة'],
+      ['📋','ملخص تنفيذي للمذكرة (Executive Summary) يُقدَّم للجنة'],
+      ['✅','تدقيق لغوي ونحوي نهائي للمذكرة قبل الطباعة والتجليد'],
+    ],
+    hl:'🏆 هدفنا: تخرجك بتقدير "مشرف جداً" أو "امتياز" بكل فخر واستحقاق!'
+  },
+  format:{
+    emoji:'🎨',color:'#4527A0',
+    title:'التنسيق النهائي والإخراج الاحترافي',
+    subtitle:'مذكرة تليق بتعبك وجهدك',
+    desc:'كثير من الطلاب يُضيّعون نقاطاً ثمينة بسبب تنسيق غير احترافي. نحوّل مذكرتك إلى مستند يعكس مستوى عملك العلمي الرفيع ويُبهر لجنة المناقشة.',
+    pts:[
+      ['✅','تنسيق الخطوط والعناوين والفقرات وفق المعايير الأكاديمية الجزائرية'],
+      ['✅','تصميم وتوحيد الجداول والأشكال البيانية بأسلوب احترافي متناسق'],
+      ['✅','ترقيم تلقائي للصفحات والعناوين والجداول والأشكال'],
+      ['✅','إعداد قائمة المحتويات والجداول والأشكال تلقائياً'],
+      ['✅','تنسيق قائمة المراجع وفق معيار APA أو حسب طلب جامعتك'],
+      ['✅','المراجعة النهائية للتأكد من خلو المذكرة من الأخطاء الشكلية'],
+    ],
+    hl:'📖 مذكرة منسقة باحتراف = انطباع أول إيجابي ودائم لدى لجنة المناقشة'
+  },
+  precision:{
+    emoji:'🎯', color:'#00695C',
+    title:'لماذا تختار Miloud SPSS؟',
+    subtitle:'دقة العمل والاحترافية — ما يميّزنا',
+    isPrecision:true
+  }
+};
+
+function openModal(key){
+  const s=S[key];
+  document.getElementById('modalEmoji').textContent=s.emoji;
+  document.getElementById('modalEmojiBg').style.background=`linear-gradient(135deg,${s.color}99,${s.color}33)`;
+  document.getElementById('modalTitle').textContent=s.title;
+  document.getElementById('modalSubtitle').textContent=s.subtitle;
+
+  let h='';
+  if(s.isPrecision){
+    h+=`<p class="modal-description">ليس مجرد خدمة، بل شراكة أكاديمية حقيقية. إليك ما يجعل عملنا مختلفاً ولماذا يثق بنا مئات الطلاب في الجامعات الجزائرية.</p>`;
+    h+=`<div class="modal-section-title">✦ خبرة ومؤهلات موثوقة</div>`;
+    h+=`<div class="precision-modal-grid">`;
+    [
+      ['🎓','مدرب ومحلل بيانات محترف','خبرة واسعة في تحليل البيانات والبحث العلمي'],
+      ['📊','إتقان 6 برامج','SPSS, AMOS, SmartPLS, JASP, R, NVivo'],
+      ['📚','قواعد بيانات عالمية','Scopus ومكتبات جامعية دولية معتمدة'],
+      ['🏆','مئات الطلاب','تخرجوا بتقديرات امتياز ومشرف جداً'],
+      ['⚡','سرعة التسليم','التزام صارم بالمواعيد المتفق عليها دون تأخير'],
+      ['🔒','سرية تامة 100%','بياناتك ومذكرتك في أمان مطلق'],
+    ].forEach(([ic,ti,tx])=>{
+      h+=`<div class="precision-card"><div class="precision-card-icon">${ic}</div><div class="precision-card-title">${ti}</div><div class="precision-card-text">${tx}</div></div>`;
+    });
+    h+=`</div>`;
+    h+=`<div class="modal-section-title">✦ منهجية العمل خطوة بخطوة</div>`;
+    h+=`<div class="steps-timeline">`;
+    [
+      ['1','الاستشارة المجانية','نفهم احتياجك بالكامل قبل أي التزام'],
+      ['2','تحديد الاحتياج','نُحدّد معك الخدمات المناسبة وجدول زمني واضح'],
+      ['3','التنفيذ الدقيق','نعمل بمنهجية علمية محكمة مع تواصل مستمر'],
+      ['4','المراجعة والتعديل','تعديلات مجانية حتى تصل للنتيجة المطلوبة'],
+      ['5','التسليم النهائي','تسليم المنتج النهائي مع دعم ما بعد التسليم'],
+    ].forEach(([n,ti,tx])=>{
+      h+=`<div class="step-row"><div class="step-num">${n}</div><div class="step-line"><div class="step-title">${ti}</div><div class="step-desc">${tx}</div></div></div>`;
+    });
+    h+=`</div>`;
+    h+=`<div class="guarantee-box"><div class="guarantee-title">🛡️ ضماناتنا لك</div><div class="guarantee-items">`;
+    ['تعديلات مجانية حتى رضاك التام','التزام صارم بالمواعيد المتفق عليها','محتوى أصيل 100% بدون نسخ أو انتحال','تواصل مباشر مع ميلود على مدار الساعة','دعم أكاديمي مستمر بعد التسليم'].forEach(g=>{
+      h+=`<div class="guarantee-item"><span>✅</span><span>${g}</span></div>`;
+    });
+    h+=`</div></div>`;
+    h+=`<div class="modal-highlight">💬 "من مجرد فكرة غامضة إلى خطة رصينة ومعتمدة" — هذا وعدنا لكل طالب</div>`;
+  } else {
+    h+=`<p class="modal-description">${s.desc}</p>`;
+    h+=`<div class="modal-section-title">✦ ماذا نقدم لك بالتفصيل</div>`;
+    h+=`<div class="modal-points">`;
+    s.pts.forEach(([ic,tx])=>{
+      h+=`<div class="modal-point"><span class="point-icon">${ic}</span><span class="point-text">${tx}</span></div>`;
+    });
+    h+=`</div>`;
+    if(s.hl) h+=`<div class="modal-highlight">${s.hl}</div>`;
+  }
+
+  document.getElementById('modalBody').innerHTML=h;
+  document.getElementById('modalOverlay').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+
+function closeModal(){
+  document.getElementById('modalOverlay').classList.remove('open');
+  document.body.style.overflow='';
+}
+
+function closeOnOverlay(e){
+  if(e.target===document.getElementById('modalOverlay')) closeModal();
+}
+
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape') closeModal();
+});
+</script>
+</body>
+</html>
